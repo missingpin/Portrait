@@ -1,0 +1,21 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: rgb(0, 0, 0);
+    overflow: hidden;
+}
+
+p{
+    margin: 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-image: url('./boywithuke1.jpg');
+    filter: grayscale(100%);
+    font-size: 12px;
+    text-align: justify;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    height: 100vh;
+}
